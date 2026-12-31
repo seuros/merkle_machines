@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.2](https://github.com/seuros/merkle_machines/compare/merkle-machines-v0.7.1...merkle-machines-v0.7.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([edec184](https://github.com/seuros/merkle_machines/commit/edec184fd3908e097f6ceffc6e3530a2a8a1461c))
+
 ## [0.7.1](https://github.com/seuros/merkle_machines/compare/merkle-machines-v0.7.0...merkle-machines-v0.7.1) (2026-11-16)
 
 
